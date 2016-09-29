@@ -14,4 +14,8 @@ Go Chirp folder
 
 ## Same module name
 
-Remove react-native-telephone-number and rm node_modules && npm install and npm start
+Remove react-native-telephone-number and 
+
+rm -rf node_modules && npm install
+
+npm start
